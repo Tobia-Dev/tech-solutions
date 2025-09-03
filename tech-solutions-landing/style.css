@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Quantico", sans-serif;
+    font-style: normal;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #007af394;
+}
+
+#navbar a {
+    display: flex;
+    text-decoration: none;
+    color: #000000;
+    font-weight: 800;
+    align-items: center;
+}
+
+#navbar a img {
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+#home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 0 20px;
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.5);
+    font-size: clamp(1.5rem, 5vw, 3rem);
+}
+
+#home button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #007af3;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#home button:hover {
+    background-color: #005bb5;
+    cursor: pointer;
+}
+
+#servizi {
+    padding: 60px 20px;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+#servizi ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#servizi h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#servizi ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-direction: column;
+}
+
+#servizi li {
+
+    color: #333;
+    background-color: #fff;
+    padding: 15px 20px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#siamo {
+    height: 50vh;
+    text-align: center;
+    background: url('siamo.jpg') no-repeat center center/cover;
+    color: rgb(255, 255, 255);
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 20px;
+    font-size: clamp(1.2rem, 1vw, 2rem);
+}
+
+
+#contatti {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+#contatti form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#contatti input, #contatti textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+#contatti input[type="submit"] {
+    background-color: #007af3;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#contatti input[type="submit"]:hover {
+    background-color: #005bb5;
+}
+
+#contatti h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+
